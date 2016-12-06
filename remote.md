@@ -4,6 +4,14 @@
 
     - mongodb
 
+      start mongodb in replication mode such that we can use [mongo-connector](https://github.com/mongodb-labs/mongo-connector) to sync data: 
+      
+      ```bash
+      mongod -c mongod.conf --replSet '$cluster_name'`
+      mongo
+      > rs.initiate()
+      ```
+      
 - services
 
     - socket.io [WAN/LAN]
