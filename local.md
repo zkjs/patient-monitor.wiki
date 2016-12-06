@@ -5,6 +5,13 @@
     - mongodb (LAN)
     - data fetching (WAN)
 
+        download startup data from remote db:
+        ```bash
+        mongodump --host localhost --port 27017 --db a --collection b.1 -o backup/ --excludeCollectionsWithPrefix=c --oplog
+        mongorestore --host localhost --port 28018 backup/
+        ```
+
+        then sync remote data to local db:
         ```bash
         # use mongo-connector to sync data from remote db
         mongo-connector -c mc.json
