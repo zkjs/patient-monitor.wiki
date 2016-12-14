@@ -1,0 +1,17 @@
+In a local (home or enterprise) network, service auto-discovery could be implemented with zeroconf. Here we use Avahi/Bonjour.
+
+On a Linux OS with avahi-daemon installed, create a service file under `/etc/avahi/services/` would help publish services right away. An example would look like:
+
+```xml
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<service-group>
+ <name replace-wildcards="yes">Mosquitto MQTT server on %h</name>
+  <service>
+   <type>_mqtt._tcp</type>
+   <port>1883</port>
+   <txt-record>a=1 b=2</txt-record>
+  </service>
+</service-group>
+```
+
+While on the client side, a service discovery tool can be used to browse and resolve the service broadcasted on the local network. For python, use [PYPI-zeroconf](https://pypi.python.org/pypi/zeroconf).
