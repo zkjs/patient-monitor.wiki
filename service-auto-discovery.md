@@ -11,7 +11,9 @@ On a Linux OS with avahi-daemon installed, create a service file under `/etc/ava
   <service>
    <type>_mqtt._tcp</type>
    <port>1883</port>
-   <txt-record>a=1 b=2</txt-record>
+   <txt-record>a=1</txt-record>
+   <txt-record>b=1</txt-record>
+   <txt-record>c=1</txt-record>
   </service>
 </service-group>
 ```
