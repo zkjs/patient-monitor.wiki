@@ -1,4 +1,4 @@
-In a local (home or enterprise) network, service auto-discovery could be implemented with zeroconf. Here we use Avahi/Bonjour.
+In a local (home or enterprise) network, service auto-discovery could be implemented with zeroconf. Here we use Avahi/Bonjour. [Reference](https://github.com/mqtt/mqtt.github.io/wiki/broker_auto-discovery)
 
 - Configuration
 
