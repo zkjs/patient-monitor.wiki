@@ -18,7 +18,7 @@ On a Linux OS with avahi-daemon installed, create a service file under `/etc/ava
 </service-group>
 ```
 
-While on the client side, a service discovery tool can be used to browse and resolve the service broadcasted on the local network. For python, use [PYPI-zeroconf](https://pypi.python.org/pypi/zeroconf).
+While on the client side, a service discovery tool can be used to browse and resolve the service broadcasted on the local network. For python, use [PYPI-zeroconf](https://pypi.python.org/pypi/zeroconf); and for Java, use [jmDNS](https://github.com/jmdns/jmdns); both are applicable on all platforms: OS X, Windows, Linux.
 
 - Security
 
