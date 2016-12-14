@@ -1,5 +1,7 @@
 In a local (home or enterprise) network, service auto-discovery could be implemented with zeroconf. Here we use Avahi/Bonjour.
 
+- Configuration
+
 On a Linux OS with avahi-daemon installed, create a service file under `/etc/avahi/services/` would help publish services right away. An example would look like:
 
 ```xml
@@ -15,3 +17,7 @@ On a Linux OS with avahi-daemon installed, create a service file under `/etc/ava
 ```
 
 While on the client side, a service discovery tool can be used to browse and resolve the service broadcasted on the local network. For python, use [PYPI-zeroconf](https://pypi.python.org/pypi/zeroconf).
+
+- Security
+
+If configuration details are needed, encrypted messages can be put in `txt-record` field.
