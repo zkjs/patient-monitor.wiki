@@ -20,6 +20,8 @@ On a Linux OS with avahi-daemon installed, create a service file under `/etc/ava
 
 While on the client side, a service discovery tool can be used to browse and resolve the service broadcasted on the local network. For python, use [PYPI-zeroconf](https://pypi.python.org/pypi/zeroconf); and for Java, use [jmDNS](https://github.com/jmdns/jmdns); both are applicable on all platforms: OS X, Windows, Linux.
 
+Android/iOS can also use this service.
+
 - Security
 
 If configuration details are needed, encrypted messages can be put in `txt-record` field.
